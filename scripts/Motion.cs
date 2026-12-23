@@ -118,7 +118,7 @@ public partial class Pet {
  static readonly double[] FingerX={35,16,0,-14,-27};
  static readonly double[] FingerY={18,2,0,2,8};
  void Chest(){
-  if(Human||String.IsNullOrWhiteSpace(cfg.pawCover))return;
+  if(String.IsNullOrWhiteSpace(cfg.pawCover))return;
   double sc=565.0/cfg.body[2];
   T(447+lean,394+breath+bob);A(lean*.055);S(sc,sc);T(-cfg.neck[0],-cfg.neck[1]);
   d.PushClip(G(cfg.pawCover));
@@ -169,6 +169,24 @@ public partial class Pet {
   var pic=humanArms[grip?1:0];
   double w=104-4*h.grip;
   E(h.x+2,h.y-5,40,11,"#29200B16");E(h.x,h.y-5,30,6,"#4F290916");
+  if(!String.IsNullOrWhiteSpace(cfg.pawCover)){
+   // A cape covers the shoulder. Keep the fingers and cuff at one scale,
+   // extending only the fabric above the cuff when reaching the far row.
+   double angle=Clamp(Math.Atan2(-dx,dy)*180/Math.PI,-39,39);
+   double rad=angle*Math.PI/180;
+   double reach=dy*Math.Cos(rad)-dx*Math.Sin(rad);
+   double drift=dx*Math.Cos(rad)+dy*Math.Sin(rad);
+   double cuff=Clamp(reach*.62,91,110);
+   double stretch=Math.Max(.45,(reach-cuff)/80);
+   var r=new Rect(-w*(grip?.38:.41),-cuff-80,w,cuff+86);
+   T(h.x,h.y);A(angle);
+   d.PushClip(new RectangleGeometry(new Rect(-500,-600,1000,600-cuff+.5)));
+   T(0,-cuff);d.PushTransform(new MatrixTransform(sign,0,(drift+sign*w*(grip?.12:.09))/80,stretch,0,0));T(0,cuff);
+   d.DrawImage(pic,r);Pop(4);
+   d.PushClip(new RectangleGeometry(new Rect(-500,-cuff-.5,1000,600)));
+   S(sign,1);d.DrawImage(pic,r);Pop(4);
+   return;
+  }
   T(h.x,h.y);A(rot);S(sign,1);
   d.DrawImage(pic,new Rect(-w*(grip?.38:.41),-len*.963,w,len));
   Pop(3);

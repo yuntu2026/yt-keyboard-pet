@@ -49,12 +49,12 @@ public partial class Pet {
   Need(cfg.shoulder!=null&&cfg.shoulder.Length==2&&cfg.shoulder[0]>0,"请设置 shoulder 为舞台上的肩部偏移。");
   if(cfg.anatomy=="human")Need(cfg.hands!=null&&cfg.hands.Length==2,"human 需要 hands 中的敲键、握鼠两张手部裁框。");
   else Need(cfg.hands==null,"猫猫不应配置人手 hands。");
+  if(!String.IsNullOrWhiteSpace(cfg.pawCover)){
+   var cover=Geometry.Parse(cfg.pawCover).Bounds;
+   Need(!cover.IsEmpty&&new Rect(cfg.body[0],cfg.body[1],cfg.body[2],cfg.body[3]).Contains(cover),"pawCover 应在 body 裁框内。");
+  }
   if(cfg.anatomy=="cat"){
    Need(cfg.pawJoint>=.45&&cfg.pawJoint<=.88,"pawJoint 是肩到趾尖之间的比例，建议 0.70。");
-   if(!String.IsNullOrWhiteSpace(cfg.pawCover)){
-    var cover=Geometry.Parse(cfg.pawCover).Bounds;
-    Need(!cover.IsEmpty&&new Rect(cfg.body[0],cfg.body[1],cfg.body[2],cfg.body[3]).Contains(cover),"pawCover 应在 body 裁框内。");
-   }
    CheckBox(cfg.arm,sheet,"arm");Anchor(cfg.root,cfg.arm,"root");Anchor(cfg.tip,cfg.arm,"tip");
    Need(cfg.tip[1]>cfg.root[1]&&Math.Abs(cfg.tip[0]-cfg.root[0])<=(cfg.tip[1]-cfg.root[1])*.6,"猫前腿图要竖直向下，root 在肩膀，tip 在趾尖，避免爪子横扭。");
   }

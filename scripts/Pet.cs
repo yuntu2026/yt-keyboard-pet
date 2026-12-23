@@ -233,7 +233,7 @@ public partial class Pet : FrameworkElement {
   d.PushClip(new RectangleGeometry(new Rect(0,0,W,570)));
   double sc=565.0/cfg.body[2];
   T(bx,by);A(lean*.055);S(sc,sc);
-  d.DrawImage(body,new Rect(cfg.body[0]-cfg.neck[0],cfg.body[1]-cfg.neck[1],cfg.body[2],cfg.body[3]));if(Human||String.IsNullOrWhiteSpace(cfg.pawCover))Wear("body",cfg.body,cfg.neck,sc);Pop(3);
+  d.DrawImage(body,new Rect(cfg.body[0]-cfg.neck[0],cfg.body[1]-cfg.neck[1],cfg.body[2],cfg.body[3]));if(String.IsNullOrWhiteSpace(cfg.pawCover))Wear("body",cfg.body,cfg.neck,sc);Pop(3);
   Pop();Decorations();
   double accent=Math.Max(0,1-(t-accentTime)*2.2);
   double shake=mood==Face.Pout?Sin(24*t)*accent*5:0;
