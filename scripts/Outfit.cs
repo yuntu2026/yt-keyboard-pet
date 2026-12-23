@@ -38,7 +38,30 @@ public partial class Pet {
  static void Anchor(int[] p,int[] box,string name){
   Need(p!=null&&p.Length==2&&p[0]>=box[0]&&p[0]<box[0]+box[2]&&p[1]>=box[1]&&p[1]<box[1]+box[3],name+" 需要位于对应部件框内。");
  }
+ // Apply the silhouette once, in atlas coordinates. Both the back layer
+ // and the foreground collar then use the same sleeve-free bitmap.
+ BitmapSource Torso(){
+  var src=Part(sheet,cfg.body,"body");
+  if(String.IsNullOrWhiteSpace(cfg.bodyMask))return src;
+  var shape=Geometry.Parse(cfg.bodyMask);
+  var box=new Rect(cfg.body[0],cfg.body[1],cfg.body[2],cfg.body[3]);
+  Need(!shape.Bounds.IsEmpty&&box.Contains(shape.Bounds)&&shape.GetArea()>0,"bodyMask 必须在 body 裁框内围出保留区域。");
+  var visual=new DrawingVisual();
+  using(var dc=visual.RenderOpen()){
+   dc.PushTransform(new TranslateTransform(-box.X,-box.Y));
+   dc.PushClip(shape);
+   dc.DrawImage(src,box);
+   dc.Pop();dc.Pop();
+  }
+  var result=new RenderTargetBitmap(src.PixelWidth,src.PixelHeight,96,96,PixelFormats.Pbgra32);
+  result.Render(visual);result.Freeze();
+  return result;
+ }
  void VerifyRig(){
+  if(cfg!=null&&cfg.previewColors!=null){
+   Need(cfg.previewColors.Length==2,"previewColors 需要两种背景颜色。");
+   foreach(string c in cfg.previewColors)Need(c!=null&&System.Text.RegularExpressions.Regex.IsMatch(c,"^#[0-9A-Fa-f]{6}$"),"previewColors 颜色应为 #RRGGBB。");
+  }
   Need(cfg!=null&&!String.IsNullOrWhiteSpace(cfg.title)&&cfg.title.Length<=64,"rig.json 缺少有效 title。");
   Need(cfg.pawWidth>=65&&cfg.pawWidth<=175,"pawWidth 应在 65 到 175 之间。");
   if(cfg.anatomy=="paw")cfg.anatomy="cat"; // legacy cat projects
@@ -76,10 +99,18 @@ public partial class Pet {
    Need(!rect.IsEmpty&&new Rect(cfg.head[0],cfg.head[1],cfg.head[2],cfg.head[3]).Contains(rect),"眼神或嘴部遮罩超出 head 框。");
   }
  }
+ // Filter oversized moving sprites once to keep outlines stable at desk size.
+ static BitmapSource Sprite(BitmapSource source,double displayWidth){
+  int width=Math.Max(32,(int)Math.Ceiling(displayWidth*1.3));
+  if(source.PixelWidth<=width*2)return source;
+  double scale=(double)width/source.PixelWidth;
+  var thumb=new TransformedBitmap(source,new ScaleTransform(scale,scale));
+  thumb.Freeze();return thumb;
+ }
  void Gear(){
   if(Human){
    var hands=Atlas("hands");
-   humanArms=new[]{Part(hands,cfg.hands[0],"hands[0]"),Part(hands,cfg.hands[1],"hands[1]")};
+   humanArms=new[]{Sprite(Part(hands,cfg.hands[0],"hands[0]"),104),Sprite(Part(hands,cfg.hands[1],"hands[1]"),104)};
   }
   var list=new List<Ornament>();
   // Old layered projects can retain their original coordinates.
@@ -100,7 +131,7 @@ public partial class Pet {
    Need(pinned||a.mode=="buddy"||a.mode=="flutter"||a.mode=="fall",a.name+" 的 mode 无效。");
    Need(a.width>0&&a.width<=900&&a.x>=0&&a.y>=0&&a.x<=(pinned?1:W)&&a.y<=(pinned?1:H),a.name+" 的宽度或位置无效。head/body 位置用 0 到 1 的比例，其余用舞台坐标。");
    if(a.sheet=="props"&&atlas==null)atlas=Atlas("props");
-   a.art=Part(a.sheet=="parts"?sheet:atlas,a.rect,a.name);
+   a.art=Sprite(Part(a.sheet=="parts"?sheet:atlas,a.rect,a.name),a.width);
   }
   ResetOrnaments();
  }

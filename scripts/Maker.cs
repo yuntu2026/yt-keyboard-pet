@@ -79,7 +79,7 @@ public class Maker {
     }
     File.Copy(Path.Combine(qa,"preview.png"),Path.Combine(dest,"透明预览.png"));
     File.WriteAllText(Path.Combine(dest,"使用说明.txt"),
-     "双击桌宠.exe 启动。左键拖动，滚轮缩放，双击角色打开管理台。\r\n右键角色或托盘头像打开快捷菜单。穿透后左键点托盘头像恢复操作。右键菜单底部可退出。\r\n表情按动作分配，导入 PNG 前先导出头图模板。自定义头图随头部移动。\r\n设置仅保存在本机。运行时全局响应键鼠，不保存输入正文。输入密码前请关闭键鼠联动。\r\n适用于 Windows x64 和 .NET Framework 4.8。二维分层动画，本地生成的未签名程序。\r\n",Encoding.UTF8);
+     "双击桌宠.exe 启动。左键拖动，滚轮缩放，双击角色打开管理台。\r\n右键角色或托盘头像打开快捷菜单。穿透后左键点托盘头像恢复操作。右键菜单底部可退出。\r\n轻点角色随机换表情，右键可关闭「轻点随机表情」。在管理台选「轻点角色」再选一张脸即可固定。\r\n表情按动作分配，导入 PNG 前先导出头图模板。自定义头图随头部移动。\r\n设置仅保存在本机。运行时全局响应键鼠，不保存输入正文。输入密码前请关闭键鼠联动。\r\n适用于 Windows x64 和 .NET Framework 4.8。二维分层动画，本地生成的未签名程序。\r\n",Encoding.UTF8);
     Console.WriteLine(File.ReadAllText(Path.Combine(qa,"report.txt")));
    }
    Run(staging,"--validate",Path.GetDirectoryName(output));

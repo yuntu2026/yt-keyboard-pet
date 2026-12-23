@@ -18,7 +18,8 @@ public class Rig {
  public string title, gazeMask, blinkMask; public int[] head,joy,body,arm,spirit,face,neck,root,tip,shoulder;
  public string motif,facesSheet,companionName;
  public int pawWidth=108;
- public string pawCover;
+ public string pawCover,bodyMask;
+ public string[] previewColors;
  public double pawJoint=.70;
  public Ornament[] accessories;
  public string anatomy; public int[] mark; public int[][] hands,props; public int[][] gaze,expressions;public string[] palette;
@@ -76,7 +77,7 @@ public partial class Pet : FrameworkElement {
  public Pet(){
   using(Stream s=Rig.Resource("parts")){sheet=BitmapFrame.Create(s,BitmapCreateOptions.PreservePixelFormat,BitmapCacheOption.OnLoad);sheet.Freeze();}
   VerifyRig();
-  head=Part(sheet,cfg.head,"head");body=Part(sheet,cfg.body,"body");if(!Human)arm=Part(sheet,cfg.arm,"arm");Gear();
+  head=Part(sheet,cfg.head,"head");body=Torso();if(!Human)arm=Part(sheet,cfg.arm,"arm");Gear();
   if(cfg.expressions!=null){
    var other=cfg.facesSheet=="parts"?sheet:Atlas("faces");
    extra=new BitmapSource[4];
@@ -118,7 +119,7 @@ public partial class Pet : FrameworkElement {
   Hand h=Assign(k);
   h.key=k;h.hit=t;
  }
- public void Reset(){foreach(Key k in keys){k.held=false;k.down=-20;} left.hit=right.hit=lastHit=lastMouse=-20;left.key=right.key=null;heat=mx=my=mb=0;erases=0;lastErase=lastClick=wink=-20;amazedUntil=poutUntil=focusUntil=0;lastActivity=t;}
+ public void Reset(){sampleUntil=0;randomSample=false;foreach(Key k in keys){k.held=false;k.down=-20;} left.hit=right.hit=lastHit=lastMouse=-20;left.key=right.key=null;heat=mx=my=mb=0;erases=0;lastErase=lastClick=wink=-20;amazedUntil=poutUntil=focusUntil=0;lastActivity=t;}
  public void Step(double dt){
   t+=dt;heat*=Math.Exp(-dt*1.42);
   double look=1-Math.Exp(-dt*19),rest=!follow?0:t-lastActivity>14?.24:1;
@@ -246,9 +247,9 @@ public partial class Pet : FrameworkElement {
   double z=HeadScale();S(z,z);T(-cfg.face[0],-cfg.face[1]);
   Rect rect=new Rect(cfg.head[0],cfg.head[1],cfg.head[2],cfg.head[3]);
   double v=t%3.83;
-  int slot=(int)mood;int art=binding[slot];
+  int slot=(int)mood;int art=ShuffleActive?slot:binding[slot];
   bool blink=(slot==0&&sampleUntil<t&&Math.Abs(v-2.28)<.077);
-  if(custom[slot]!=null)d.DrawImage(custom[slot],rect);
+  if(!ShuffleActive&&custom[slot]!=null)d.DrawImage(custom[slot],rect);
   else if(art>=2&&extra!=null){
    d.DrawImage(extra[art-2],rect);
    if(art==5&&t-lastActivity>17.1&&!String.IsNullOrEmpty(cfg.blinkMask)){
@@ -321,7 +322,15 @@ public partial class Pet : FrameworkElement {
  public void Save(string file,int size,bool bg,Point? cursor=null){
   DrawingVisual vis=new DrawingVisual();RenderOptions.SetBitmapScalingMode(vis,BitmapScalingMode.HighQuality);using(DC g=vis.RenderOpen()){
    g.PushTransform(new ScaleTransform(size/W,size/W));
-   if(bg)g.DrawRectangle(B("#2B1F36/#4A283B"),null,new Rect(0,0,W,H+4));
+   if(bg){
+    if(cfg.previewColors==null)g.DrawRectangle(B("#2B1F36/#4A283B"),null,new Rect(0,0,W,H+4));
+    else{
+     g.DrawRectangle(B(String.Join("/",cfg.previewColors)),null,new Rect(0,0,W,H+4));
+     g.DrawEllipse(B("#48FFFFFF"),null,new Point(450,335),314,314);
+     g.DrawEllipse(null,P("#98FFFFFF",2),new Point(450,335),329,329);
+     g.DrawEllipse(B("#26313A7D"),null,new Point(427,704),342,26);
+    }
+   }
    Paint(g);
    if(cursor.HasValue){
     g.PushTransform(new TranslateTransform(cursor.Value.X,cursor.Value.Y));
@@ -414,7 +423,17 @@ public partial class Pet : FrameworkElement {
     Save(Path.Combine(dir,"gaze-"+i.ToString("000")+".png"),540,true,cursor);
    }
   }
-  File.WriteAllText(Path.Combine(dir,"report.txt"),cfg.anatomy+(HasPupils?" | pupil tracking":" | head tracking only")+" | "+String.Join(", ",Array.ConvertAll(ornaments,x=>x.name))+" | "+observed.Count+" expressions, "+keys.Count+" positions OK, desk orientation OK, chord OK, pause OK, mouse motion and click OK, 240 demo steps OK, 8 gaze directions and 6 simultaneous key pairs OK");
+  Reset();Step(.1);
+  for(int i=0;i<120;i++){
+   int old=previousTap;
+   Tap();Step(.03);
+   if(!ShuffleActive||(int)mood!=sample||sample<0||sample>=(Expressive?6:2)||sample==old)throw new Exception("Tap shuffle");
+  }
+  Step(1.5);if(ShuffleActive||mood!=Face.Smile)throw new Exception("Tap timeout");
+  randomTap=false;Tap();Step(.03);
+  if(ShuffleActive||mood!=Face.Laugh)throw new Exception("Fixed tap");
+  randomTap=true;
+  File.WriteAllText(Path.Combine(dir,"report.txt"),cfg.anatomy+(HasPupils?" | pupil tracking":" | head tracking only")+" | "+String.Join(", ",Array.ConvertAll(ornaments,x=>x.name))+" | "+observed.Count+" expressions, "+keys.Count+" positions OK, desk orientation OK, chord OK, pause OK, mouse motion and click OK, 240 demo steps OK, 8 gaze directions and 6 simultaneous key pairs OK, 120 random taps, timeout and fixed tap OK");
  }
 }
 public partial class Floating : Window {
@@ -504,6 +523,7 @@ public partial class Floating : Window {
  public Floating(bool test,bool autoplay){
   pet=new Pet{Width=Pet.W,Height=Pet.H};
   Content=new Viewbox{Stretch=Stretch.Fill,Child=pet};
+  ui=new PetTheme(pet.cfg.palette);
   ReadPrefs(test||autoplay);Title=pet.cfg.title+"  ·  键鼠桌宠";Width=desired;Height=Width*Pet.H/Pet.W;WindowStyle=WindowStyle.None;
   WindowStartupLocation=WindowStartupLocation.Manual;ResizeMode=ResizeMode.NoResize;AllowsTransparency=true;
   ShowActivated=false;ShowInTaskbar=false;Background=Brushes.Transparent;Topmost=true;
@@ -515,8 +535,13 @@ public partial class Floating : Window {
     Dispatcher.BeginInvoke(DispatcherPriority.Background,new Action(OpenStudio));
     return;
    }
-   pet.wink=pet.t;
-   if(e.ClickCount==1&&e.LeftButton==MouseButtonState.Pressed)DragMove();
+   if(e.ClickCount!=1||e.LeftButton!=MouseButtonState.Pressed)return;
+   double x=Left,y=Top;
+   DragMove();
+   if(Math.Abs(Left-x)<SystemParameters.MinimumHorizontalDragDistance&&Math.Abs(Top-y)<SystemParameters.MinimumVerticalDragDistance){
+    if(savedTheme>=0)FinishDemo();
+    pet.Tap();Wake();
+   }
   };
   MouseRightButtonUp+=delegate(object o,MouseButtonEventArgs e){e.Handled=true;RequestMenu();};
   MouseWheel+=delegate(object o,MouseWheelEventArgs e){ResizePet(Width*(e.Delta>0?1.08:1/1.08));};

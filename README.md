@@ -1,16 +1,16 @@
 # 键鼠桌宠工坊 · yt-keyboard-pet
 
-![胡桃「宿雪桃红」一手搭着鼠标，一手放在红金键盘上](docs/images/cover.png)
+![神里绫华「花时来信」一手握着鼠标，一手搭在蓝金键盘上](docs/images/cover.png)
 
 **用一张人物图或猫咪照片，做一个会跟着你打字的 Windows 桌宠。** 给 AI 助手一张清晰的参考图，从 [16 种画风](#选画风)里挑一种，就能把喜欢的 Q 版人物或猫猫放到桌面上。
 
-移动鼠标，胡桃的目光会跟着你走。敲几行字，她会把握鼠标的手也挪到键盘上。停下来，一只手回到鼠标，另一只手留在键盘。连空格键上都藏着一朵梅花。
+移动鼠标，神里绫华的目光会跟着你走。敲几行字，她就把两只手都放到键盘上。停下来，一只手回到鼠标，另一只手还搭在键盘上。草帽上的小黄花，也出现在鼠标和空格键上。
 
-**[下载 Skill 压缩包](https://github.com/yuntu2026/yt-keyboard-pet/releases/latest/download/yt-keyboard-pet.zip)** · [直接试用胡桃](https://github.com/yuntu2026/yt-keyboard-pet/releases/latest/download/yt-keyboard-pet-hutao-win-x64.zip) · [在豆包工作中试用](#在豆包工作中试用) · [看小红书展示图](#小红书展示图) · [版本说明](https://github.com/yuntu2026/yt-keyboard-pet/releases/latest)
+**[下载 Skill 压缩包](https://github.com/yuntu2026/yt-keyboard-pet/releases/latest/download/yt-keyboard-pet.zip)** · [直接试用神里绫华](https://github.com/yuntu2026/yt-keyboard-pet/releases/latest/download/yt-keyboard-pet-ayaka-win-x64.zip) · [在豆包工作中试用](#在豆包工作中试用) · [看小红书展示图](#小红书展示图) · [版本说明](https://github.com/yuntu2026/yt-keyboard-pet/releases/latest)
 
-每个桌宠有 **6 种表情、3 套键鼠配色和 3 档大小**。下面是胡桃「宿雪桃红」的四段动作。快速打字时她会露出认真的表情，闲下来一会儿就开始打盹。
+每个桌宠有 **6 种表情、3 套键鼠配色和 3 档大小**。下面是绫华「花时来信」的四段动作。轻点一下，她会随机换个表情。快速打字时她会变认真，闲下来一会儿就开始打盹。
 
-![胡桃跟随视线、双手打字、开心一笑和困倦打盹](docs/images/motion.gif)
+![绫华看向鼠标、双手打字、开心一笑和困倦打盹](docs/images/motion.gif)
 
 ## 在豆包工作中试用
 
@@ -59,21 +59,23 @@
 
 ## 试用和设置桌宠
 
-选一个试用包，完整解压后双击里面的 EXE。无需安装 Skill 或登录 AI 账号。下图用了深色背景方便看动作，实际桌面上背景透明。
+选一个试用包，完整解压后双击里面的 EXE。无需安装 Skill 或登录 AI 账号。下图为动作演示，实际桌面上背景透明。
 
-| [胡桃 · 宿雪桃红](https://github.com/yuntu2026/yt-keyboard-pet/releases/latest/download/yt-keyboard-pet-hutao-win-x64.zip) | [神里绫华 · 花时来信](https://github.com/yuntu2026/yt-keyboard-pet/releases/latest/download/yt-keyboard-pet-ayaka-win-x64.zip) | [橘猫 · 糖栗](https://github.com/yuntu2026/yt-keyboard-pet/releases/latest/download/yt-keyboard-pet-cat-win-x64.zip) |
+| [神里绫华 · 花时来信](https://github.com/yuntu2026/yt-keyboard-pet/releases/latest/download/yt-keyboard-pet-ayaka-win-x64.zip) | [胡桃 · 宿雪桃红](https://github.com/yuntu2026/yt-keyboard-pet/releases/latest/download/yt-keyboard-pet-hutao-win-x64.zip) | [橘猫 · 糖栗](https://github.com/yuntu2026/yt-keyboard-pet/releases/latest/download/yt-keyboard-pet-cat-win-x64.zip) |
 | :---: | :---: | :---: |
-| ![胡桃敲红金键盘](docs/images/hutao.gif) | ![绫华敲蓝金键盘](docs/images/ayaka.gif) | ![糖栗用白爪拍键](docs/images/typing.gif) |
-| `胡桃桌宠.exe` | `桌宠.exe` | `桌宠.exe` |
-| 小幽灵、梅花发簪 | 蓝金蝶、金盏花雨 | 水手领、金鳍小鱼 |
+| ![绫华敲蓝金键盘](docs/images/ayaka.gif) | ![胡桃敲红金键盘](docs/images/hutao.gif) | ![糖栗用白爪拍键](docs/images/typing.gif) |
+| `桌宠.exe` | `胡桃桌宠.exe` | `桌宠.exe` |
+| 蓝金蝶、金盏花雨 | 小幽灵、梅花发簪 | 水手领、金鳍小鱼 |
 
-**双击桌宠**打开管理台。先选上排的动作，再选下排的表情。比如想让胡桃在按下回车时笑一笑，点「按下回车」，再点「欢笑」。也可以看看[绫华的配饰](docs/images/ayaka-studio.png)和[糖栗的管理台](docs/images/studio.png)。
+**轻点桌宠**会随机换个表情，连续两次不重复。约 1.3 秒后回到当前动作对应的表情。想固定成笑脸，双击打开管理台，选「轻点角色」，再选「欢笑」。想恢复随机，在右键菜单或管理台打开「轻点随机表情」。
 
-![胡桃的桌宠管理台，可设置六种表情、专属装饰、键鼠配色和桌宠大小](docs/images/hutao-studio.png)
+菜单和管理台的颜色跟着角色走。绫华用蓝紫和浅白，快捷菜单里能看到蓝金蝶。也可以看看[胡桃的管理台](docs/images/hutao-studio.png)和[糖栗的管理台](docs/images/studio.png)。
 
-- **试动作**，右键桌宠，在[快捷菜单](docs/images/hutao-menu.png)点「播放演示」，看 8 秒完整动作。
+![绫华的桌宠管理台，可设置随机表情、专属装饰、键鼠配色和桌宠大小](docs/images/ayaka-studio.png)
+
+- **试动作**，右键桌宠，在[快捷菜单](docs/images/ayaka-menu.png)点「播放演示」，看 8 秒完整动作。
 - **调大小**，左键拖动换位置，滚轮微调大小。管理台可选迷你 240、标准 320、大号 418。
-- **换表情**，先看[六种表情](docs/images/hutao-faces.png)，再导出对齐模板，按模板导入透明头图。自定义静态头图随头部移动，独立眼神跟随需要另外校准瞳孔和眼睑。
+- **换表情**，先看[六种表情](docs/images/promo-catalog.png)，再导出对齐模板，按模板导入透明头图。自定义静态头图随头部移动，独立眼神跟随需要另外校准瞳孔和眼睑。
 - **恢复操作**，开启鼠标穿透后，左键点任务栏托盘头像。右键头像可以暂停联动或退出。
 
 **输入密码或共享屏幕前，请先关闭「键鼠联动」。** 桌宠会响应全局键鼠输入，动画在本机计算，不保存输入正文，不上传按键。旁人仍可能从手的位置和键帽高亮推测按键。
@@ -82,16 +84,16 @@
 
 ## 小红书展示图
 
-下面三张 **1200 × 1600** 竖图用胡桃「宿雪桃红」的桌宠画面和动作帧制作。点击任一张查看原图。
+下面三张 **1200 × 1600** 竖图用神里绫华「花时来信」的桌宠画面和动作帧制作。点击任一张查看原图。
 
 | 主题封面 | 6 种表情图鉴 | 4 组动效分解 |
 | :---: | :---: | :---: |
-| [![胡桃键鼠桌宠封面](docs/images/promo-cover.png)](docs/images/promo-cover.png) | [![胡桃六种表情](docs/images/promo-catalog.png)](docs/images/promo-catalog.png) | [![四组动作分帧](docs/images/promo-motion.png)](docs/images/promo-motion.png) |
+| [![神里绫华键鼠桌宠封面](docs/images/promo-cover.png)](docs/images/promo-cover.png) | [![绫华六种表情](docs/images/promo-catalog.png)](docs/images/promo-catalog.png) | [![四组动作分帧](docs/images/promo-motion.png)](docs/images/promo-motion.png) |
 
 ## 制作环境
 
 - 适用于 Windows x64 和 .NET Framework 4.8。试用程序为本机编译的未签名 EXE，运行前请核对[下载来源和 SHA256 校验值](https://github.com/yuntu2026/yt-keyboard-pet/releases/latest)。如设备限制运行，请遵循设备策略。
-- 桌宠采用二维分层动画，不含 Live2D Cubism 工程。胡桃与神里绫华为《原神》角色，试用包为非官方同人演示。制作和分享新桌宠时，请使用有权使用的素材。
+- 桌宠采用二维分层动画，不含 Live2D Cubism 工程。神里绫华与胡桃为《原神》角色，试用包为非官方同人演示。制作和分享新桌宠时，请使用有权使用的素材。
 - 源码仓库附有原创橘猫糖栗的 [PNG 图集](project/parts.png)和[定位配置](project/rig.json)。下载并解压源码，双击 `scripts\make.cmd` 即可重建糖栗。无需另装 Python 或 Node.js。
 
 需要调试时，在仓库根目录用 PowerShell 运行下面两条命令。第二条会短暂显示窗口，检查 63 个键位、组合键、鼠标动作、表情、[快捷菜单](docs/images/menu.png)和管理台。输出请选择新的空目录。

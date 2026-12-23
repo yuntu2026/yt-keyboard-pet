@@ -14,7 +14,30 @@ public partial class Pet {
  public double sampleUntil;
  public BitmapSource Frame(int n){return n==0?head:n==1?joy:extra==null?head:extra[n-2];}
  public BitmapSource Chosen(int n){return custom[n]??Frame(binding[n]);}
- public void Preview(int n){sample=n; sampleUntil=t+2;InvalidateVisual();}
+ public bool randomTap=true;
+ readonly Random reactions=new Random();
+ int previousTap=-1;
+ bool randomSample;
+ public bool ShuffleActive {get{return randomSample&&sampleUntil>t;}}
+ public void Tap(){
+  lastActivity=t;
+  if(!randomTap){
+   sampleUntil=0;randomSample=false;wink=t;
+  }else{
+   int count=Expressive?6:2;
+   int current=ShuffleActive?sample:binding[(int)mood];
+   int[] options=new int[count];int available=0;
+   for(int i=0;i<count;i++)
+    if(i!=current&&(count==2||i!=previousTap))options[available++]=i;
+   previousTap=sample=options[reactions.Next(available)];
+   randomSample=true;sampleUntil=t+1.3;wink=-20;
+  }
+  InvalidateVisual();
+ }
+ public void Preview(int n){
+  if(n==1&&randomTap){Tap();return;}
+  randomSample=false;sample=n;sampleUntil=t+2;InvalidateVisual();
+ }
  BitmapSource[] humanArms;
  public string[] labels={"微笑","欢笑","认真","惊讶","鼓腮","打盹"};
  public string[] states={"日常待机","轻点角色","快速打字","按下回车","连续删除","静置休息"};
