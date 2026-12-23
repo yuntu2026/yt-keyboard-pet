@@ -6,7 +6,9 @@
 
 移动鼠标，神里绫华的目光会跟着你走。敲几行字，她就把两只手都放到键盘上。停下来，一只手回到鼠标，另一只手还搭在键盘上。草帽上的小黄花，也出现在鼠标和空格键上。
 
-**[下载 Skill 压缩包](https://github.com/yuntu2026/yt-keyboard-pet/releases/latest/download/yt-keyboard-pet.zip)** · [直接试用神里绫华](https://github.com/yuntu2026/yt-keyboard-pet/releases/latest/download/yt-keyboard-pet-ayaka-win-x64.zip) · [在豆包工作中试用](#在豆包工作中试用) · [看小红书展示图](#小红书展示图) · [版本说明](https://github.com/yuntu2026/yt-keyboard-pet/releases/latest)
+**[下载神里绫华 EXE](https://github.com/yuntu2026/yt-keyboard-pet/releases/latest/download/yt-keyboard-pet-ayaka-win-x64.exe)** · **[下载胡桃 EXE](https://github.com/yuntu2026/yt-keyboard-pet/releases/latest/download/yt-keyboard-pet-hutao-win-x64.exe)** · [下载制作 Skill](https://github.com/yuntu2026/yt-keyboard-pet/releases/latest/download/yt-keyboard-pet.zip) · [在豆包工作中试用](#在豆包工作中试用) · [看小红书展示图](#小红书展示图) · [版本说明](https://github.com/yuntu2026/yt-keyboard-pet/releases/latest)
+
+适用于 Windows x64。两个 EXE 都能单独运行，无需解压。程序未签名，运行前请[核对 SHA256 校验值](https://github.com/yuntu2026/yt-keyboard-pet/releases/latest/download/SHA256SUMS-EXE.txt)。输入密码前请关闭键鼠联动。
 
 每个桌宠有 **6 种表情、3 套键鼠配色和 3 档大小**。下面是绫华「花时来信」的四段动作。轻点一下，她会随机换个表情。快速打字时她会变认真，闲下来一会儿就开始打盹。
 
@@ -59,12 +61,12 @@
 
 ## 试用和设置桌宠
 
-选一个试用包，完整解压后双击里面的 EXE。无需安装 Skill 或登录 AI 账号。下图为动作演示，实际桌面上背景透明。
+绫华和胡桃可以直接下载 EXE，双击运行。想一起保存透明预览和使用说明，选 ZIP，完整解压后再打开里面的 EXE。试用无需安装 Skill 或登录 AI 账号。下图为动作演示，实际桌面上背景透明。
 
-| [神里绫华 · 花时来信](https://github.com/yuntu2026/yt-keyboard-pet/releases/latest/download/yt-keyboard-pet-ayaka-win-x64.zip) | [胡桃 · 宿雪桃红](https://github.com/yuntu2026/yt-keyboard-pet/releases/latest/download/yt-keyboard-pet-hutao-win-x64.zip) | [橘猫 · 糖栗](https://github.com/yuntu2026/yt-keyboard-pet/releases/latest/download/yt-keyboard-pet-cat-win-x64.zip) |
+| 神里绫华 · 花时来信 | 胡桃 · 宿雪桃红 | 橘猫 · 糖栗 |
 | :---: | :---: | :---: |
 | ![绫华敲蓝金键盘](docs/images/ayaka.gif) | ![胡桃敲红金键盘](docs/images/hutao.gif) | ![糖栗用白爪拍键](docs/images/typing.gif) |
-| `桌宠.exe` | `胡桃桌宠.exe` | `桌宠.exe` |
+| **[直接下载 EXE](https://github.com/yuntu2026/yt-keyboard-pet/releases/latest/download/yt-keyboard-pet-ayaka-win-x64.exe)** · [ZIP](https://github.com/yuntu2026/yt-keyboard-pet/releases/latest/download/yt-keyboard-pet-ayaka-win-x64.zip) | **[直接下载 EXE](https://github.com/yuntu2026/yt-keyboard-pet/releases/latest/download/yt-keyboard-pet-hutao-win-x64.exe)** · [ZIP](https://github.com/yuntu2026/yt-keyboard-pet/releases/latest/download/yt-keyboard-pet-hutao-win-x64.zip) | [下载糖栗 ZIP](https://github.com/yuntu2026/yt-keyboard-pet/releases/latest/download/yt-keyboard-pet-cat-win-x64.zip) |
 | 蓝金蝶、金盏花雨 | 小幽灵、梅花发簪 | 水手领、金鳍小鱼 |
 
 **轻点桌宠**会随机换个表情，连续两次不重复。约 1.3 秒后回到当前动作对应的表情。想固定成笑脸，双击打开管理台，选「轻点角色」，再选「欢笑」。想恢复随机，在右键菜单或管理台打开「轻点随机表情」。
