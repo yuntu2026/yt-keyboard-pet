@@ -2,9 +2,19 @@
 
 ![神里绫华「花时来信」一手握着鼠标，一手搭在蓝金键盘上](docs/images/cover.png)
 
-**用一张人物图或猫咪照片，做一个会跟着你打字的 Windows 桌宠。** 给 AI 助手一张清晰的参考图，从 [16 种画风](#选画风)里挑一种，就能把喜欢的 Q 版人物或猫猫放到桌面上。
+**用一张人物图或猫咪照片，在 Windows 上制作键鼠桌宠。Windows 和 Mac 都能试用下面三个示例。** 给 AI 助手一张清晰的参考图，从 [16 种画风](#选画风)里挑一种，就能把喜欢的 Q 版人物或猫猫放到桌面上。
 
 移动鼠标，神里绫华的目光会跟着你走。敲几行字，她就把两只手都放到键盘上。停下来，一只手回到鼠标，另一只手还搭在键盘上。草帽上的小黄花，也出现在鼠标和空格键上。
+
+## Mac 试用 · Apple 芯片
+
+[神里绫华 · 花时来信](https://github.com/yuntu2026/yt-keyboard-pet/releases/download/mac-v1.0.0/yt-keyboard-pet-ayaka-mac-arm64.zip)　·　[胡桃 · 宿雪桃红](https://github.com/yuntu2026/yt-keyboard-pet/releases/download/mac-v1.0.0/yt-keyboard-pet-hutao-mac-arm64.zip)　·　[橘猫 · 糖栗](https://github.com/yuntu2026/yt-keyboard-pet/releases/download/mac-v1.0.0/yt-keyboard-pet-cat-mac-arm64.zip)
+
+macOS 13 起，下载一个 ZIP，解压后打开应用。拖动换位置，单击换表情，右键或菜单栏爪印可播放演示、切换表情、调整大小、暂停、开启鼠标穿透或退出。穿透后从爪印菜单恢复。联动默认关闭，开启后只根据鼠标位置和最近的按键活动交替敲击，不读取字符或具体键位。未移植 Windows 管理台、配饰和自定义头图编辑。三个应用均为本机临时签名，未经 Apple 公证，系统可能限制运行。请核对[校验清单](https://github.com/yuntu2026/yt-keyboard-pet/releases/download/mac-v1.0.0/SHA256SUMS-MAC.txt)。
+
+在 Apple 芯片 Mac 上安装 Xcode 命令行工具后，从源码根目录运行 `bash macos/build.sh`，用随附的原创糖栗工程构建到新的 `build/mac` 目录。另两套同人素材仅随对应试用包提供。
+
+## Windows 试用与制作
 
 **[下载神里绫华 EXE](https://github.com/yuntu2026/yt-keyboard-pet/releases/latest/download/yt-keyboard-pet-ayaka-win-x64.exe)** · **[下载胡桃 EXE](https://github.com/yuntu2026/yt-keyboard-pet/releases/latest/download/yt-keyboard-pet-hutao-win-x64.exe)** · [下载制作 Skill](https://github.com/yuntu2026/yt-keyboard-pet/releases/latest/download/yt-keyboard-pet.zip) · [在豆包工作中试用](#在豆包工作中试用) · [看小红书展示图](#小红书展示图) · [版本说明](https://github.com/yuntu2026/yt-keyboard-pet/releases/latest)
 
