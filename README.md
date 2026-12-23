@@ -8,6 +8,10 @@
 
 **[下载神里绫华 EXE](https://github.com/yuntu2026/yt-keyboard-pet/releases/latest/download/yt-keyboard-pet-ayaka-win-x64.exe)** · **[下载胡桃 EXE](https://github.com/yuntu2026/yt-keyboard-pet/releases/latest/download/yt-keyboard-pet-hutao-win-x64.exe)** · [下载制作 Skill](https://github.com/yuntu2026/yt-keyboard-pet/releases/latest/download/yt-keyboard-pet.zip) · [在豆包工作中试用](#在豆包工作中试用) · [看小红书展示图](#小红书展示图) · [版本说明](https://github.com/yuntu2026/yt-keyboard-pet/releases/latest)
 
+> **版权声明**
+>
+> 键鼠桌宠工坊由云途（yuntu2026）自主开发。胡桃和神里绫华两款桌宠均为非官方同人作品，仅供免费试用。两位《原神》角色的版权归米哈游所有。
+
 适用于 Windows x64。两个 EXE 都能单独运行，无需解压。程序未签名，运行前请[核对 SHA256 校验值](https://github.com/yuntu2026/yt-keyboard-pet/releases/latest/download/SHA256SUMS-EXE.txt)。输入密码前请关闭键鼠联动。
 
 每个桌宠有 **6 种表情、3 套键鼠配色和 3 档大小**。下面是绫华「花时来信」的四段动作。轻点一下，她会随机换个表情。快速打字时她会变认真，闲下来一会儿就开始打盹。
