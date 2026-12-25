@@ -10,7 +10,7 @@
 | Apple 芯片 Mac | [选一个 Mac 试用包](#mac-preview) |
 | 用自己的照片做桌宠 | [交给 Codex 安装](#在-codex-中使用) · [下载 Skill ZIP](https://github.com/yuntu2026/yt-keyboard-pet/releases/latest/download/yt-keyboard-pet.zip) · [豆包工作](#在豆包工作中试用) |
 
-试用包无需 AI 账号。Windows 程序未签名，请核对 [EXE 校验值](https://github.com/yuntu2026/yt-keyboard-pet/releases/latest/download/SHA256SUMS-EXE.txt) 或 [ZIP 校验值](https://github.com/yuntu2026/yt-keyboard-pet/releases/latest/download/SHA256SUMS.txt)。输入密码前请关闭键鼠联动。个人学习和非商业使用免费，商用须事先取得书面授权。[使用许可](LICENSE.txt)
+试用包无需 AI 账号。Windows 程序未签名，请核对 [EXE 校验值](https://github.com/yuntu2026/yt-keyboard-pet/releases/latest/download/SHA256SUMS-EXE.txt) 或 [ZIP 校验值](https://github.com/yuntu2026/yt-keyboard-pet/releases/latest/download/SHA256SUMS.txt)。输入密码前请关闭键鼠联动。当前源码使用 MIT。[使用许可](LICENSE.txt)
 
 ## Windows 试用与制作
 
@@ -18,7 +18,7 @@
 >
 > 键鼠桌宠工坊由云途（yuntu2026）自主开发。胡桃和神里绫华两款桌宠均为非官方同人作品，仅供免费试用。两位《原神》角色的版权归米哈游所有。
 >
-> **个人学习和非商业使用免费，商业使用须事先取得书面授权。** 详见[云途非商业源码许可 1.1](LICENSE.txt)。
+> **当前源码按 MIT 协议开放。历史发行包按随包许可使用。** 详见[MIT 协议](LICENSE.txt)。
 
 双击下载的 EXE，或把 ZIP 完整解压再打开里面的 EXE。看到桌宠后，轻点换表情，双击打开管理台。[三款动作对照与设置](#试用和设置桌宠) · [小红书展示图](#小红书展示图) · [版本说明](https://github.com/yuntu2026/yt-keyboard-pet/releases/latest)
 
@@ -138,13 +138,17 @@ macOS 13 起，下载一个 ZIP，解压后打开应用。拖动换位置，单�
 
 [绘制和定位](references/rig.md) · [打包与验收](references/check.md) · [同系列的角色光标工坊](https://github.com/yuntu2026/yt-cursor-skin)
 
-## 为什么采用非商业许可
+## 使用与分享
 
-我看到有人把我免费分享的 Skill 拿去卖。我把原版放在这里，大家可以直接免费下载。欢迎自己改，也欢迎把改进版免费分享给其他人。
+这个项目采用 [MIT 协议](LICENSE.txt)，你可以免费使用、修改，也可以用它接单赚钱。
 
-分享时请保留署名、项目链接和许可全文。发布修改版请注明改动和日期。出售 Skill、打包进付费课程或会员资源、收费部署等商业用途，须事先取得书面授权。
+如果它真的帮你赚到了钱，欢迎回来告诉我一声。我也挺想知道，大家用它做出了什么有意思的东西。
 
-[云途非商业源码许可 1.1](LICENSE.txt) 仅适用于云途有权许可的内容。本许可不授予《原神》角色或其他第三方素材的使用权。使用前请备份重要数据，留意许可第六条的担保和责任限制。
+如果觉得好用，欢迎给项目点个 Star。
+
+接单不用事先申请，也不用在主页挂我的名字。分发软件副本或实质性部分时，请保留版权声明和 MIT 许可全文。第三方内容按各自许可使用。
+
+本许可不授予《原神》角色或其他第三方素材的使用权。
 
 ---
 
