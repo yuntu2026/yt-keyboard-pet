@@ -1,22 +1,18 @@
-# 键鼠桌宠工坊 · yt-keyboard-pet
+# YT 键鼠桌宠工坊
 
-![神里绫华「花时来信」一手握着鼠标，一手搭在蓝金键盘上](docs/images/cover.png)
+![绫华一手握着鼠标，一手搭在蓝金键盘上](docs/images/cover.png)
 
-**用一张人物图或猫咪照片，在 Windows 上制作键鼠桌宠。Windows 和 Mac 都能试用下面三个示例。** 给 AI 助手一张清晰的参考图，从 [16 种画风](#选画风)里挑一种，就能把喜欢的 Q 版人物或猫猫放到桌面上。
+**想直接玩，下载桌宠就行。** 移动鼠标，看它的视线跟着走。敲几行字，它就跟着打字。想换成自家的猫，再把照片交给 AI 助手制作。
 
-移动鼠标，神里绫华的目光会跟着你走。敲几行字，她就把两只手都放到键盘上。停下来，一只手回到鼠标，另一只手还搭在键盘上。草帽上的小黄花，也出现在鼠标和空格键上。
+| 你的设备或目标 | 选择入口 |
+| --- | --- |
+| Windows x64 直接试用 | [绫华 EXE](https://github.com/yuntu2026/yt-keyboard-pet/releases/latest/download/yt-keyboard-pet-ayaka-win-x64.exe) · [胡桃 EXE](https://github.com/yuntu2026/yt-keyboard-pet/releases/latest/download/yt-keyboard-pet-hutao-win-x64.exe) · [橘猫 ZIP](https://github.com/yuntu2026/yt-keyboard-pet/releases/latest/download/yt-keyboard-pet-cat-win-x64.zip) |
+| Apple 芯片 Mac | [选一个 Mac 试用包](#mac-preview) |
+| 用自己的照片做桌宠 | [交给 Codex 安装](#在-codex-中使用) · [下载 Skill ZIP](https://github.com/yuntu2026/yt-keyboard-pet/releases/latest/download/yt-keyboard-pet.zip) · [豆包工作](#在豆包工作中试用) |
 
-## Mac 试用 · Apple 芯片
-
-[神里绫华 · 花时来信](https://github.com/yuntu2026/yt-keyboard-pet/releases/download/mac-v1.0.0/yt-keyboard-pet-ayaka-mac-arm64.zip)　·　[胡桃 · 宿雪桃红](https://github.com/yuntu2026/yt-keyboard-pet/releases/download/mac-v1.0.0/yt-keyboard-pet-hutao-mac-arm64.zip)　·　[橘猫 · 糖栗](https://github.com/yuntu2026/yt-keyboard-pet/releases/download/mac-v1.0.0/yt-keyboard-pet-cat-mac-arm64.zip)
-
-macOS 13 起，下载一个 ZIP，解压后打开应用。拖动换位置，单击换表情，右键或菜单栏爪印可播放演示、切换表情、调整大小、暂停、开启鼠标穿透或退出。穿透后从爪印菜单恢复。联动默认关闭，开启后只根据鼠标位置和最近的按键活动交替敲击，不读取字符或具体键位。未移植 Windows 管理台、配饰和自定义头图编辑。三个应用均为本机临时签名，未经 Apple 公证，系统可能限制运行。请核对[校验清单](https://github.com/yuntu2026/yt-keyboard-pet/releases/download/mac-v1.0.0/SHA256SUMS-MAC.txt)。
-
-在 Apple 芯片 Mac 上安装 Xcode 命令行工具后，从源码根目录运行 `bash macos/build.sh`，用随附的原创糖栗工程构建到新的 `build/mac` 目录。另两套同人素材仅随对应试用包提供。
+试用包无需 AI 账号。Windows 程序未签名，请核对 [EXE 校验值](https://github.com/yuntu2026/yt-keyboard-pet/releases/latest/download/SHA256SUMS-EXE.txt) 或 [ZIP 校验值](https://github.com/yuntu2026/yt-keyboard-pet/releases/latest/download/SHA256SUMS.txt)。输入密码前请关闭键鼠联动。个人学习和非商业使用免费，商用须事先取得书面授权。[使用许可](LICENSE.txt)
 
 ## Windows 试用与制作
-
-**[下载神里绫华 EXE](https://github.com/yuntu2026/yt-keyboard-pet/releases/latest/download/yt-keyboard-pet-ayaka-win-x64.exe)** · **[下载胡桃 EXE](https://github.com/yuntu2026/yt-keyboard-pet/releases/latest/download/yt-keyboard-pet-hutao-win-x64.exe)** · [下载制作 Skill](https://github.com/yuntu2026/yt-keyboard-pet/releases/latest/download/yt-keyboard-pet.zip) · [在豆包工作中试用](#在豆包工作中试用) · [看小红书展示图](#小红书展示图) · [版本说明](https://github.com/yuntu2026/yt-keyboard-pet/releases/latest)
 
 > **版权声明**
 >
@@ -24,11 +20,38 @@ macOS 13 起，下载一个 ZIP，解压后打开应用。拖动换位置，单�
 >
 > **个人学习和非商业使用免费，商业使用须事先取得书面授权。** 详见[云途非商业源码许可 1.1](LICENSE.txt)。
 
-适用于 Windows x64。两个 EXE 都能单独运行，无需解压。程序未签名，运行前请[核对 SHA256 校验值](https://github.com/yuntu2026/yt-keyboard-pet/releases/latest/download/SHA256SUMS-EXE.txt)。输入密码前请关闭键鼠联动。
+双击下载的 EXE，或把 ZIP 完整解压再打开里面的 EXE。看到桌宠后，轻点换表情，双击打开管理台。[三款动作对照与设置](#试用和设置桌宠) · [小红书展示图](#小红书展示图) · [版本说明](https://github.com/yuntu2026/yt-keyboard-pet/releases/latest)
 
 每个桌宠有 **6 种表情、3 套键鼠配色和 3 档大小**。下面是绫华「花时来信」的四段动作。轻点一下，她会随机换个表情。快速打字时她会变认真，闲下来一会儿就开始打盹。
 
 ![绫华看向鼠标、双手打字、开心一笑和困倦打盹](docs/images/motion.gif)
+
+<a id="mac-preview"></a>
+
+## Mac 试用 · Apple 芯片
+
+[神里绫华 · 花时来信](https://github.com/yuntu2026/yt-keyboard-pet/releases/download/mac-v1.0.0/yt-keyboard-pet-ayaka-mac-arm64.zip)　·　[胡桃 · 宿雪桃红](https://github.com/yuntu2026/yt-keyboard-pet/releases/download/mac-v1.0.0/yt-keyboard-pet-hutao-mac-arm64.zip)　·　[橘猫 · 糖栗](https://github.com/yuntu2026/yt-keyboard-pet/releases/download/mac-v1.0.0/yt-keyboard-pet-cat-mac-arm64.zip)
+
+macOS 13 起，下载一个 ZIP，解压后打开应用。拖动换位置，单击换表情，右键或菜单栏爪印可播放演示、切换表情、调整大小、暂停、开启鼠标穿透或退出。穿透后从爪印菜单恢复。联动默认关闭，开启后只根据鼠标位置和最近的按键活动交替敲击，不读取字符或具体键位。未移植 Windows 管理台、配饰和自定义头图编辑。三个应用均为本机临时签名，未经 Apple 公证，系统可能限制运行。请核对[校验清单](https://github.com/yuntu2026/yt-keyboard-pet/releases/download/mac-v1.0.0/SHA256SUMS-MAC.txt)。
+
+<details>
+<summary>开发者选读 · 从源码构建 Mac 应用</summary>
+
+在 Apple 芯片 Mac 上安装 Xcode 命令行工具后，从源码根目录运行 `bash macos/build.sh`，用随附的原创糖栗工程构建到新的 `build/mac` 目录。另两套同人素材仅随对应试用包提供。
+
+</details>
+
+## 在 Codex 中使用
+
+在 Codex 里发下面这句话，安装后重新打开 Codex。
+
+> 帮我从 https://github.com/yuntu2026/yt-keyboard-pet 的正式发布页下载制作技能 yt-keyboard-pet.zip，核对同版校验清单，安装到我的全局技能目录。检查 SKILL.md 能否正常读取，如果已经装过，先告诉我版本和本地改动。
+
+也可以自己解压，把包含 `SKILL.md` 的整层 `yt-keyboard-pet` 文件夹放进 Windows 的 `%USERPROFILE%\.codex\skills\`。新开对话，附上自家猫咪的照片，试试下面这句话。
+
+> $yt-keyboard-pet 把照片里的橘猫做成 Q 版桌宠，选 12 日系赛璐璐。保留额头的虎斑、白爪和薄荷绿水手领。让前爪从领口下自然伸出来，把铃铛画在空格键上。
+
+人物有敲键、握鼠两种手型。猫猫用前爪分区轻拍键盘。配饰从参考图里挑，没有合适的也可以不加。Skill 压缩包只含制作说明、脚本和源码，想直接玩可以下载下面的[桌宠试用包](#试用和设置桌宠)。
 
 ## 在豆包工作中试用
 
@@ -39,14 +62,6 @@ macOS 13 起，下载一个 ZIP，解压后打开应用。拖动换位置，单�
 > 请用 yt-keyboard-pet，按附件给《原神》神里绫华做一个「花时来信」Q 版键鼠桌宠，选 12 日系赛璐璐。保留草帽、蓝蝴蝶结和白披肩，把帽子上的黄花画到鼠标上。先给我看待机和双手打字的效果，再打包。
 
 已在 Windows 本机验证制作和运行。豆包工作从导入到交付的完整流程还待实测，入口和权限可能随客户端版本变化。制作新角色需要助手能读图、生图和保存文件。如果助手能生成工程但不能编译，完整解压工程包后，在 Windows 上双击 `scripts\make.cmd` 即可制作。
-
-## 在 Codex 中使用
-
-解压 ZIP，把整个 `yt-keyboard-pet` 文件夹放进 `%USERPROFILE%\.codex\skills\`，重新打开 Codex。附上自家猫咪的照片后，可以这样说。
-
-> $yt-keyboard-pet 把照片里的橘猫做成 Q 版桌宠，选 12 日系赛璐璐。保留额头的虎斑、白爪和薄荷绿水手领。让前爪从领口下自然伸出来，把铃铛画在空格键上。
-
-人物有敲键、握鼠两种手型。猫猫用前爪分区轻拍键盘。配饰从参考图里挑，没有合适的也可以不加。Skill 压缩包只含制作说明、脚本和源码，想直接玩可以下载下面的[桌宠试用包](#试用和设置桌宠)。
 
 ## 选画风
 
@@ -130,3 +145,9 @@ macOS 13 起，下载一个 ZIP，解压后打开应用。拖动换位置，单�
 分享时请保留署名、项目链接和许可全文。发布修改版请注明改动和日期。出售 Skill、打包进付费课程或会员资源、收费部署等商业用途，须事先取得书面授权。
 
 [云途非商业源码许可 1.1](LICENSE.txt) 仅适用于云途有权许可的内容。本许可不授予《原神》角色或其他第三方素材的使用权。使用前请备份重要数据，留意许可第六条的担保和责任限制。
+
+---
+
+<p align="center"><strong>想要学AI的跟我们来</strong></p>
+
+<p align="center"><a href="https://www.yuntuagi.cn/learning"><picture><source media="(max-width: 740px)" srcset="https://raw.githubusercontent.com/YuntuTech/.github/main/profile/links/study-small.png"><img src="https://raw.githubusercontent.com/YuntuTech/.github/main/profile/links/study.png" width="24%" alt="免费AI学习"></picture></a> <a href="https://www.yuntuagi.cn/software/skills"><picture><source media="(max-width: 740px)" srcset="https://raw.githubusercontent.com/YuntuTech/.github/main/profile/links/download-small.png"><img src="https://raw.githubusercontent.com/YuntuTech/.github/main/profile/links/download.png" width="24%" alt="开源项目下载"></picture></a> <a href="https://www.yuntuagi.cn/enterprise?tab=services"><picture><source media="(max-width: 740px)" srcset="https://raw.githubusercontent.com/YuntuTech/.github/main/profile/links/services-small.png"><img src="https://raw.githubusercontent.com/YuntuTech/.github/main/profile/links/services.png" width="24%" alt="企业服务"></picture></a> <a href="https://www.yuntuagi.cn/community"><picture><source media="(max-width: 740px)" srcset="https://raw.githubusercontent.com/YuntuTech/.github/main/profile/links/join-small.png"><img src="https://raw.githubusercontent.com/YuntuTech/.github/main/profile/links/join.png" width="24%" alt="加入云途"></picture></a></p>
