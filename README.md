@@ -1,6 +1,6 @@
 # YT 键鼠桌宠工坊
 
-![绫华一手握着鼠标，一手搭在蓝金键盘上](docs/images/cover.png)
+![绫华一手握着鼠标，一手搭在蓝金键盘上](docs/images/cover.q90.webp)
 
 **想直接玩，下载桌宠就行。** 移动鼠标，看它的视线跟着走。敲几行字，它就跟着打字。想换成自家的猫，再把照片交给 AI 助手制作。
 
@@ -24,7 +24,7 @@
 
 每个桌宠有 **6 种表情、3 套键鼠配色和 3 档大小**。下面是绫华「花时来信」的四段动作。轻点一下，她会随机换个表情。快速打字时她会变认真，闲下来一会儿就开始打盹。
 
-![绫华看向鼠标、双手打字、开心一笑和困倦打盹](docs/images/motion.gif)
+![绫华看向鼠标、双手打字、开心一笑和困倦打盹](docs/images/motion.q90.webp)
 
 <a id="mac-preview"></a>
 
@@ -69,7 +69,7 @@ macOS 13 起，下载一个 ZIP，解压后打开应用。拖动换位置，单�
 
 同一个神里绫华「花时来信」，换一种画法，草帽和键帽的质感也会变。喜欢清晰的轮廓、分块的阴影，选 **12 日系赛璐璐**。想让蓝色蝴蝶结带点绣线的厚度，可以试试 **05 十字绣布贴风**。直接告诉助手画风名或编号就行。
 
-[![神里绫华「花时来信」16 种画风，按行从左到右依次为 01 至 16](docs/images/styles.png)](docs/images/styles.png)
+[![神里绫华「花时来信」16 种画风，按行从左到右依次为 01 至 16](docs/images/styles.q90.webp)](docs/images/styles.png)
 
 第 **12** 格取自[绫华桌宠](https://github.com/yuntu2026/yt-keyboard-pet/releases/latest/download/yt-keyboard-pet-ayaka-win-x64.zip)的透明预览。其余 15 格是选画风用的示意图。画风在制作时选定，运行中可以换表情、配色和配饰。
 
@@ -98,7 +98,9 @@ macOS 13 起，下载一个 ZIP，解压后打开应用。拖动换位置，单�
 
 | 神里绫华 · 花时来信 | 胡桃 · 宿雪桃红 | 橘猫 · 糖栗 |
 | :---: | :---: | :---: |
-| ![绫华敲蓝金键盘](docs/images/ayaka.gif) | ![胡桃敲红金键盘](docs/images/hutao.gif) | ![糖栗用白爪拍键](docs/images/typing.gif) |
+点下面的预览图可查看原始打字动图。
+
+| [![绫华敲蓝金键盘 · 点击查看动图](docs/images/ayaka.poster.webp)](docs/images/ayaka.gif) | [![胡桃敲红金键盘 · 点击查看动图](docs/images/hutao.poster.webp)](docs/images/hutao.gif) | [![糖栗用白爪拍键 · 点击查看动图](docs/images/typing.poster.webp)](docs/images/typing.gif) |
 | **[直接下载 EXE](https://github.com/yuntu2026/yt-keyboard-pet/releases/latest/download/yt-keyboard-pet-ayaka-win-x64.exe)** · [ZIP](https://github.com/yuntu2026/yt-keyboard-pet/releases/latest/download/yt-keyboard-pet-ayaka-win-x64.zip) | **[直接下载 EXE](https://github.com/yuntu2026/yt-keyboard-pet/releases/latest/download/yt-keyboard-pet-hutao-win-x64.exe)** · [ZIP](https://github.com/yuntu2026/yt-keyboard-pet/releases/latest/download/yt-keyboard-pet-hutao-win-x64.zip) | [下载糖栗 ZIP](https://github.com/yuntu2026/yt-keyboard-pet/releases/latest/download/yt-keyboard-pet-cat-win-x64.zip) |
 | 蓝金蝶、金盏花雨 | 小幽灵、梅花发簪 | 水手领、金鳍小鱼 |
 
@@ -106,7 +108,7 @@ macOS 13 起，下载一个 ZIP，解压后打开应用。拖动换位置，单�
 
 菜单和管理台的颜色跟着角色走。绫华用蓝紫和浅白，快捷菜单里能看到蓝金蝶。也可以看看[胡桃的管理台](docs/images/hutao-studio.png)和[糖栗的管理台](docs/images/studio.png)。
 
-![绫华的桌宠管理台，可设置随机表情、专属装饰、键鼠配色和桌宠大小](docs/images/ayaka-studio.png)
+![绫华的桌宠管理台，可设置随机表情、专属装饰、键鼠配色和桌宠大小](docs/images/ayaka-studio.q90.webp)
 
 - **试动作**，右键桌宠，在[快捷菜单](docs/images/ayaka-menu.png)点「播放演示」，看 8 秒完整动作。
 - **调大小**，左键拖动换位置，滚轮微调大小。管理台可选迷你 240、标准 320、大号 418。
@@ -123,7 +125,7 @@ macOS 13 起，下载一个 ZIP，解压后打开应用。拖动换位置，单�
 
 | 主题封面 | 6 种表情图鉴 | 4 组动效分解 |
 | :---: | :---: | :---: |
-| [![神里绫华键鼠桌宠封面](docs/images/promo-cover.png)](docs/images/promo-cover.png) | [![绫华六种表情](docs/images/promo-catalog.png)](docs/images/promo-catalog.png) | [![四组动作分帧](docs/images/promo-motion.png)](docs/images/promo-motion.png) |
+| [![神里绫华键鼠桌宠封面](docs/images/promo-cover.q90.webp)](docs/images/promo-cover.png) | [![绫华六种表情](docs/images/promo-catalog.q90.webp)](docs/images/promo-catalog.png) | [![四组动作分帧](docs/images/promo-motion.q90.webp)](docs/images/promo-motion.png) |
 
 ## 制作环境
 
@@ -176,4 +178,4 @@ macOS 13 起，下载一个 ZIP，解压后打开应用。拖动换位置，单�
 
 想学 AI，欢迎来社群一起做项目。想聊工具开发或企业培训，可以加微信 `TQwendao`（云途本人）。
 
-<p align="center"><a href="https://www.yuntuagi.cn/learning"><picture><source media="(max-width: 740px)" srcset="https://raw.githubusercontent.com/YuntuTech/.github/main/profile/links/study-small.png"><img src="https://raw.githubusercontent.com/YuntuTech/.github/main/profile/links/study.png" width="24%" alt="免费AI学习"></picture></a> <a href="https://www.yuntuagi.cn/software/skills"><picture><source media="(max-width: 740px)" srcset="https://raw.githubusercontent.com/YuntuTech/.github/main/profile/links/download-small.png"><img src="https://raw.githubusercontent.com/YuntuTech/.github/main/profile/links/download.png" width="24%" alt="开源项目下载"></picture></a> <a href="https://www.yuntuagi.cn/enterprise?tab=services"><picture><source media="(max-width: 740px)" srcset="https://raw.githubusercontent.com/YuntuTech/.github/main/profile/links/services-small.png"><img src="https://raw.githubusercontent.com/YuntuTech/.github/main/profile/links/services.png" width="24%" alt="企业服务"></picture></a> <a href="https://www.yuntuagi.cn/community"><picture><source media="(max-width: 740px)" srcset="https://raw.githubusercontent.com/YuntuTech/.github/main/profile/links/join-small.png"><img src="https://raw.githubusercontent.com/YuntuTech/.github/main/profile/links/join.png" width="24%" alt="加入云途"></picture></a></p>
+<p align="center"><a href="https://www.yuntuagi.cn/learning"><picture><source media="(max-width: 740px)" srcset="https://raw.githubusercontent.com/YuntuTech/.github/main/profile/links/study-small.q90.webp"><img src="https://raw.githubusercontent.com/YuntuTech/.github/main/profile/links/study.q90.webp" width="24%" alt="免费AI学习"></picture></a> <a href="https://www.yuntuagi.cn/software/skills"><picture><source media="(max-width: 740px)" srcset="https://raw.githubusercontent.com/YuntuTech/.github/main/profile/links/download-small.q90.webp"><img src="https://raw.githubusercontent.com/YuntuTech/.github/main/profile/links/download.q90.webp" width="24%" alt="开源项目下载"></picture></a> <a href="https://www.yuntuagi.cn/enterprise?tab=services"><picture><source media="(max-width: 740px)" srcset="https://raw.githubusercontent.com/YuntuTech/.github/main/profile/links/services-small.q90.webp"><img src="https://raw.githubusercontent.com/YuntuTech/.github/main/profile/links/services.q90.webp" width="24%" alt="企业服务"></picture></a> <a href="https://www.yuntuagi.cn/community"><picture><source media="(max-width: 740px)" srcset="https://raw.githubusercontent.com/YuntuTech/.github/main/profile/links/join-small.q90.webp"><img src="https://raw.githubusercontent.com/YuntuTech/.github/main/profile/links/join.q90.webp" width="24%" alt="加入云途"></picture></a></p>
