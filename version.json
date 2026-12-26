@@ -1,0 +1,22 @@
+{
+  "repo": "yuntu2026/yt-keyboard-pet",
+  "tag": "v1.2.0",
+  "asset": "yt-keyboard-pet.zip",
+  "files": {
+    "LICENSE.txt": "e37af5ad3a3a4ec307c335ea3bed91812906f75d1191c1d213c38762a291a2b5",
+    "SKILL.md": "6877d43c9710598cb4ecbe078cddea0d27a797f0a66725610d3e67cad67e785c",
+    "docs/images/styles.png": "3330a7ea53ae54a0c193cb14bef1dd7ba2a2c9d0d9de48d9468392db55f27788",
+    "references/check.md": "b11bb5b96b5870258829503ea15901d42fb177ad632cc3e445f30349bc2b7bf0",
+    "references/rig.md": "daffe49c46a71a7eeb05dd797c07ffcb2cb7f7eba1eb249aa84cbf92c0e27463",
+    "scripts/Maker.cs": "1f1dba02c4d3ddca188b719d2b7df4ff1a740b3c38684b422c615dd2af399cf0",
+    "scripts/Motion.cs": "5cd2e5bed587e2b6a6c1f81a79ab716acaa744d9aac3194c880d3a7f02fac105",
+    "scripts/Outfit.cs": "862f65a50f77e60e1dbca82ebc724e08c1ac4617043040f8e60191309f8ba886",
+    "scripts/Pet.cs": "d9820ed08a2211b9a8289cb7fc84bd7accedd52899b42eb1b1b640f9f563ecb6",
+    "scripts/PetMenu.cs": "f58d85c48d77ba4ccafd6142991c80cb092fabd026e34dcfeac4f4562e95e022",
+    "scripts/Studio.cs": "d5af888565b07bf4ba4da19755d81af2bf97cafdbf8b29b8b368ad6e5927f8fc",
+    "scripts/build.ps1": "82358afa9f6df8e9ecd88a411ee28f616fcfcd7c1a650eb1ba92d29c14070cf8",
+    "scripts/make.cmd": "e1862801b403a3910b9279dca22615312ee4c975d7c99af5d68428792e21526d",
+    "scripts/pack.py": "5169eccff309b4f38026f8b25ffdbd7401608aef16e719e62b7e9e7f830b9a8e",
+    "scripts/update.py": "9f8f8056c945c061eed207b449ba986dfa099f41909b974f07de2d1469757552"
+  }
+}

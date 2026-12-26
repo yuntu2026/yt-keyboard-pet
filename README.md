@@ -4,7 +4,7 @@
 
 **想直接玩，下载桌宠就行。** 移动鼠标，看它的视线跟着走。敲几行字，它就跟着打字。想换成自家的猫，再把照片交给 AI 助手制作。
 
-| 你的设备或目标 | 选择入口 |
+| 想做什么 | 从这里开始 |
 | --- | --- |
 | Windows x64 直接试用 | [绫华 EXE](https://github.com/yuntu2026/yt-keyboard-pet/releases/latest/download/yt-keyboard-pet-ayaka-win-x64.exe) · [胡桃 EXE](https://github.com/yuntu2026/yt-keyboard-pet/releases/latest/download/yt-keyboard-pet-hutao-win-x64.exe) · [橘猫 ZIP](https://github.com/yuntu2026/yt-keyboard-pet/releases/latest/download/yt-keyboard-pet-cat-win-x64.zip) |
 | Apple 芯片 Mac | [选一个 Mac 试用包](#mac-preview) |
@@ -42,6 +42,8 @@ macOS 13 起，下载一个 ZIP，解压后打开应用。拖动换位置，单�
 </details>
 
 ## 在 Codex 中使用
+
+从 v1.2.0 起，正式版 Skill ZIP 自带更新检查。旧用户先备份并换装一次新版，保留自己的作品目录。支持执行命令的助手每次使用前可用 Python 3.9+ 检查 GitHub 正式版，校验下载后备份并更新。无需额外安装云途工具，不发送照片或作品。离线、缺少 Python 或本地文件有改动时沿用现有版本。可在安装目录创建 `.no-update` 关闭检查。备份在 skills 同级的 `.yt-backups` 下。此功能仅更新 Skill。
 
 在 Codex 里发下面这句话，安装后重新打开 Codex。
 
@@ -137,6 +139,26 @@ macOS 13 起，下载一个 ZIP，解压后打开应用。拖动换位置，单�
 ~~~
 
 [绘制和定位](references/rig.md) · [打包与验收](references/check.md) · [同系列的角色光标工坊](https://github.com/yuntu2026/yt-cursor-skin)
+
+## 常见问题
+
+<details>
+<summary>以前装过，怎么接上自动更新？</summary>
+
+先备份原来的 Skill 文件夹。下载最新版制作 Skill ZIP，完整解压后替换同名目录，再开一个会话。只下载成品或试用程序不会安装更新器。
+</details>
+
+<details>
+<summary>每次使用都要重新下载吗？</summary>
+
+不用。助手先查询正式版版本号，有新版才下载并核对 SHA-256。更新器只用 Python 标准库。没有命令执行权限时可以手动下载新版。
+</details>
+
+<details>
+<summary>我改过文件，更新时会丢吗？</summary>
+
+如果发现安装文件变化或多出文件，自动替换会停止。请另存自己的改动。需要还原时，退出使用中的工具，把备份目录中的旧版恢复到原来的安装位置。
+</details>
 
 ## 使用与分享
 
