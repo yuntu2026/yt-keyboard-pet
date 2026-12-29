@@ -4,6 +4,8 @@
 
 **想直接玩，下载桌宠就行。** 移动鼠标，看它的视线跟着走。敲几行字，它就跟着打字。想换成自家的猫，再把照片交给 AI 助手制作。
 
+## [📖 查看文字版教程 ↗](https://www.yuntuagi.cn/learning/tools/yt-keyboard-pet)
+
 | 想做什么 | 从这里开始 |
 | --- | --- |
 | Windows x64 直接试用 | [绫华 EXE](https://github.com/yuntu2026/yt-keyboard-pet/releases/latest/download/yt-keyboard-pet-ayaka-win-x64.exe) · [胡桃 EXE](https://github.com/yuntu2026/yt-keyboard-pet/releases/latest/download/yt-keyboard-pet-hutao-win-x64.exe) · [橘猫 ZIP](https://github.com/yuntu2026/yt-keyboard-pet/releases/latest/download/yt-keyboard-pet-cat-win-x64.zip) |
